@@ -2,6 +2,10 @@
 
 A Streamlit app that answers questions about research papers using Retrieval-Augmented Generation (RAG). PDFs in the `research_papers/` folder are split into chunks, embedded with OpenAI embeddings, stored in a FAISS vector store, and queried with a Groq-hosted LLM (`openai/gpt-oss-20b`) via LangChain.
 
+## Demo
+
+![RAG Document Q&A demo answering "What is attention in transformers"](assets/demo.png)
+
 ## Features
 
 - Loads every PDF in `research_papers/`
@@ -50,6 +54,7 @@ streamlit run app.py
 ```
 .
 ├── app.py              # Streamlit RAG app
+├── assets/demo.png     # App screenshot
 ├── research_papers/    # PDFs to query
 ├── .env                # API keys (not committed)
 ├── .gitignore
